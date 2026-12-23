@@ -19,7 +19,12 @@ An early trial. Open it in your headset's browser and press **Play in VR**. Noth
 | Steer | Hold the wheel and turn it, or push a thumbstick | Drag the wheel, or arrow keys |
 | Change speed | Push the red lever, or flick a thumbstick up or down | Stop, Slow, Ahead |
 | Binoculars | A or X, or the button on your notes | Binos, or B |
+| Choose a passage | B or Y, or **Passages** on the board by the lever | Passages |
+| Sound on, quiet or off | **Sound** on the same board | Sound |
+| Leave VR | **Leave VR** on the same board | |
 | Ask the chart | Point at it and pull the trigger, or pinch | Tap it |
+
+Every sound is made in code for this game: sea, wind, engine, gulls, bell buoys, ships and a harbour fog horn, each heard from where it is.
 
 Sit down for your first go, and take the headset off if you feel queasy. The places are made up and time is squeezed, so please don't navigate by them.
 
